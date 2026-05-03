@@ -1,5 +1,7 @@
 # Linux Persistence Scanner
 
+![Go](https://img.shields.io/badge/Go-1.21+-00ADD8?logo=go&logoColor=white) ![Tests](https://img.shields.io/badge/Tests-33%20passing-brightgreen) ![License](https://img.shields.io/badge/License-MIT-green)
+
 Malware survives reboots by installing itself into startup mechanisms — systemd
 units, cron jobs, shell profile files, and legacy init scripts.  These locations
 are spread across the filesystem and easy to overlook during incident response.
@@ -198,14 +200,6 @@ Add it to `allScanners` in `main.go` and it appears automatically in the output.
 
 ---
 
-## Learning Objectives
-
-- [ ] Understand all major Linux persistence mechanisms used by malware
-- [ ] Understand how systemd unit files work (service, timer, path, socket types)
-- [ ] Understand crontab syntax and per-user crontab storage
-- [ ] Understand LD_PRELOAD hijacking and shared library injection
-- [ ] Understand how to write testable Go tools using dependency injection
-
 ---
 
 ## References
@@ -224,4 +218,3 @@ MIT — see [LICENSE](LICENSE).
 
 ---
 
-*NullAI Lab — Linux Persistence Scanner*
