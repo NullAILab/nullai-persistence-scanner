@@ -1,0 +1,9 @@
+persistence-scanner
+persistence-scanner.exe
+*.out
+*.test
+baseline.json
+report-*.txt
+.DS_Store
+.vscode/
+.idea/

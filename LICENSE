@@ -1,0 +1,43 @@
+MIT License
+
+Copyright (c) 2026 NullAI Lab
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+────────────────────────────────────────────────────────────────────────────
+
+RESPONSIBLE USE GUIDELINES
+
+This software scans system configuration files to detect persistence mechanisms.
+
+PERMITTED USE
+  - Scanning systems you own or are explicitly authorised to administer
+  - Security research, incident response, and forensic investigation
+  - Integration into authorised CI/CD pipelines and provisioning scripts
+  - Blue team training and lab environments
+
+RESPONSIBLE REMINDER
+  This tool reads system configuration and reports findings — it does NOT
+  make any changes to the system.  However, the information it produces
+  (installed services, startup scripts, cron jobs) is sensitive system
+  intelligence.  Store scan reports securely and limit access to
+  authorised personnel.
+
+  Do not run this tool on systems you do not own or have not received
+  explicit written permission to audit.
